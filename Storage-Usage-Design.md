@@ -232,6 +232,7 @@ type Batch struct {
 
  **Others Considerations**
 
+
     1. timeliness
 
        by default, will schedule increment ckp each 5s and global ckp each 100 increment ckps have done.
